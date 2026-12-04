@@ -9,6 +9,7 @@ which we then decontaminated. This repo reproduces the dataset end to end.
 
 **Paper:** [arXiv](https://arxiv.org/abs/2612.02061) ·
 **Data:** [Hugging Face](https://huggingface.co/datasets/commoncrawl/atlantic-cc-v1.0) ·
+**Extractor:** [resiliparse-rs fork](https://github.com/marin-community/atlantic-cc-resiliparse) ·
 **Classifiers:** [fastText](https://huggingface.co/marin-community/atlantic-cc-fasttext) →
 [pooled transformer](https://huggingface.co/marin-community/atlantic-cc-pooled-transformer) →
 [ModernBERT](https://huggingface.co/marin-community/atlantic-cc-modernbert) ·
