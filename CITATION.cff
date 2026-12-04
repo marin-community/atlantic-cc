@@ -1,0 +1,37 @@
+cff-version: 1.2.0
+message: "If you use Atlantic-CC or this code, please cite our paper."
+title: "Atlantic-CC"
+repository-code: "https://github.com/marin-community/atlantic-cc"
+license: Apache-2.0
+authors:
+  - family-names: Ryan
+    given-names: Michael J.
+  - family-names: Held
+    given-names: William
+  - family-names: Kotha
+    given-names: Suhas
+  - family-names: Choi
+    given-names: Yejin
+  - family-names: Yang
+    given-names: Diyi
+  - family-names: Liang
+    given-names: Percy
+preferred-citation:
+  type: generic
+  title: "Generative Curation Yields Bigger and Better Data for Pretraining LLMs"
+  authors:
+    - family-names: Ryan
+      given-names: Michael J.
+    - family-names: Held
+      given-names: William
+    - family-names: Kotha
+      given-names: Suhas
+    - family-names: Choi
+      given-names: Yejin
+    - family-names: Yang
+      given-names: Diyi
+    - family-names: Liang
+      given-names: Percy
+  year: 2026
+  doi: 10.48550/arXiv.2612.02061
+  url: "https://arxiv.org/abs/2612.02061"
